@@ -1,0 +1,58 @@
+study,ref_source,cancer,outcome,hr,lcl,ucl,hr_type,in_inoue,in_landre,landre_hr_same_study,source_type,huang_z_group
+Tsukaguchi 2025,Inoue Fig2,NSCLC,OS,0.67,0.46,0.97,adjusted,1,0,,journal,0
+McMillan 2025,Inoue Fig2,NSCLC,OS,0.62,0.30,1.27,adjusted,1,0,,journal,0
+Iwahashi 2025,Inoue Fig2,NSCLC,OS,0.75,0.52,1.09,adjusted,1,0,,journal,0
+Huang Z 2025 Mar,Inoue Fig2,NSCLC,OS,0.47,0.37,0.60,adjusted,1,0,,journal,1
+Gomez-Randulfe 2025,Inoue Fig2,NSCLC,OS,0.88,0.70,1.10,unadjusted,1,0,,journal,0
+Hirata 2024,Inoue Fig2,NSCLC,OS,0.78,0.31,1.96,adjusted,1,0,,journal,0
+Catozzi 2024 (NSCLC),Inoue Fig2,NSCLC,OS,0.63,0.45,0.88,unadjusted,1,0,,journal,0
+Rousseau 2023,Inoue Fig2,NSCLC,OS,0.68,0.45,1.02,adjusted,1,1,0.67 (0.45-1.00),journal,0
+Karaboue 2022,Inoue Fig2,NSCLC,OS,0.17,0.08,0.37,adjusted,1,1,0.17 (0.08-0.36),journal,0
+Nepote 2025,Inoue Fig2,Melanoma,OS,0.22,0.05,0.92,adjusted,1,0,,journal,0
+Amici 2025,Inoue Fig2,Melanoma,OS,1.06,0.71,1.58,adjusted,1,0,,journal,0
+Yeung 2023,Inoue Fig2,Melanoma,OS,0.42,0.23,0.76,adjusted,1,1,0.33 (0.20-0.54),journal,0
+Goncalves 2023,Inoue Fig2,Melanoma,OS,0.45,0.23,0.87,unadjusted,1,1,0.45 (0.23-0.88),journal,0
+Qian 2021,Inoue Fig2,Melanoma,OS,0.46,0.24,0.90,adjusted,1,1,0.55 (0.33-0.93),journal,0
+Ishizuka 2025,Inoue Fig2,Gastric,OS,0.67,0.50,0.90,adjusted,1,0,,journal,0
+Cheng 2025,Inoue Fig2,Gastric,OS,0.63,0.42,0.95,adjusted,1,0,,journal,0
+Tanaka 2024,Inoue Fig2,Gastric,OS,0.34,0.17,0.68,adjusted,1,0,,journal,0
+Ruiz-Torres 2024,Inoue Fig2,HNSCC,OS,0.71,0.58,0.86,adjusted,1,0,,journal,0
+Janopaul-Naylor 2024,Inoue Fig2,HNSCC,OS,1.44,0.75,2.76,unadjusted,1,0,,journal,0
+Patel 2024,Inoue Fig2,RCC,OS,0.57,0.33,0.98,adjusted,1,1,0.51 (0.29-0.90) [2022 abstract],journal,0
+Dizman 2023,Inoue Fig2,RCC,OS,0.63,0.34,1.17,adjusted,1,1,0.63 (0.34-1.18),journal,0
+Huang S 2025,Inoue Fig2,Esophageal,OS,2.63,1.20,5.77,adjusted,1,0,,journal,0
+Nomura 2023,Inoue Fig2,Esophageal,OS,0.39,0.21,0.72,adjusted,1,1,0.49 (0.26-0.92),journal,0
+Huang Z 2025 Dec,Inoue Fig2,SCLC,OS,0.37,0.26,0.53,adjusted,1,0,,journal,1
+Goncalves 2025,Inoue Fig2,Urothelial,OS,0.35,0.12,1.00,adjusted,1,0,,journal,0
+Zheng 2024,Inoue Fig2,Biliary,OS,0.62,0.41,0.93,adjusted,1,0,,journal,0
+Catozzi 2024 (other),Inoue Fig2,Mixed,OS,0.68,0.36,1.28,unadjusted,1,0,,journal,0
+Fernandez-Manas 2023,Landre Fig2A,RCC,OS,0.32,0.13,0.79,unknown,0,1,,abstract,0
+Ortego 2022,Landre Fig2A,Urothelial,OS,0.38,0.21,0.67,unknown,0,1,,abstract,0
+Vilalta 2021,Landre Fig2A,NSCLC,OS,0.54,0.35,0.84,unknown,0,1,,abstract,0
+Cortellini 2022,Landre Fig2A,NSCLC,OS,0.65,0.36,1.17,unknown,0,1,,letter,0
+Barrios 2022,Landre Fig2A,NSCLC,OS,0.80,0.38,1.68,unknown,0,1,,abstract,0
+Tsukaguchi 2025,Inoue Fig3,NSCLC,PFS,0.80,0.59,1.09,adjusted,1,0,,journal,0
+McMillan 2025,Inoue Fig3,NSCLC,PFS,0.60,0.32,1.12,adjusted,1,0,,journal,0
+Iwahashi 2025,Inoue Fig3,NSCLC,PFS,0.77,0.55,1.07,unadjusted,1,0,,journal,0
+Huang Z 2025 Mar,Inoue Fig3,NSCLC,PFS,0.54,0.45,0.65,adjusted,1,0,,journal,1
+Gomez-Randulfe 2025,Inoue Fig3,NSCLC,PFS,0.92,0.74,1.15,unadjusted,1,0,,journal,0
+Hirata 2024,Inoue Fig3,NSCLC,PFS,0.39,0.17,0.91,adjusted,1,0,,journal,0
+Rousseau 2023,Inoue Fig3,NSCLC,PFS,0.69,0.49,0.98,adjusted,1,1,0.69 (0.49-0.98),journal,0
+Karaboue 2022,Inoue Fig3,NSCLC,PFS,0.26,0.11,0.58,adjusted,1,1,0.26 (0.11-0.61),journal,0
+Nepote 2025,Inoue Fig3,Melanoma,PFS,0.35,0.14,0.90,adjusted,1,0,,journal,0
+Amici 2025,Inoue Fig3,Melanoma,PFS,1.01,0.72,1.41,adjusted,1,0,,journal,0
+Yeung 2023,Inoue Fig3,Melanoma,PFS,0.50,0.29,0.86,unadjusted,1,1,0.50 (0.29-0.87),journal,0
+Ishizuka 2025,Inoue Fig3,Gastric,PFS,0.70,0.53,0.92,adjusted,1,0,,journal,0
+Cheng 2025,Inoue Fig3,Gastric,PFS,0.75,0.49,1.15,unadjusted,1,0,,journal,0
+Tanaka 2024,Inoue Fig3,Gastric,PFS,0.36,0.20,0.66,adjusted,1,0,,journal,0
+Ruiz-Torres 2024,Inoue Fig3,HNSCC,PFS,0.63,0.41,0.97,adjusted,1,0,,journal,0
+Janopaul-Naylor 2024,Inoue Fig3,HNSCC,PFS,1.15,0.67,1.98,unadjusted,1,0,,journal,0
+Patel 2024,Inoue Fig3,RCC,PFS,0.70,0.50,0.98,adjusted,1,0,,journal,0
+Nomura 2023,Inoue Fig3,Esophageal,PFS,0.40,0.22,0.72,unadjusted,1,1,0.40 (0.22-0.73),journal,0
+Huang Z 2025 Dec,Inoue Fig3,SCLC,PFS,0.48,0.36,0.65,adjusted,1,0,,journal,1
+Goncalves 2025,Inoue Fig3,Urothelial,PFS,0.43,0.18,1.03,adjusted,1,0,,journal,0
+Zheng 2024,Inoue Fig3,Biliary,PFS,0.55,0.38,0.79,adjusted,1,0,,journal,0
+Naganuma 2025,Inoue Fig3,HCC,PFS,0.81,0.69,0.96,adjusted,1,0,,journal,0
+Ortego 2022,Landre Fig2B,Urothelial,PFS,0.38,0.22,0.65,unknown,0,1,,abstract,0
+Vilalta 2021,Landre Fig2B,NSCLC,PFS,0.42,0.28,0.64,unknown,0,1,,abstract,0
+Cortellini 2022,Landre Fig2B,NSCLC,PFS,0.66,0.41,1.06,unknown,0,1,,letter,0

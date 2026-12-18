@@ -1,0 +1,3 @@
+outcome,description,k,pooled_hr,egger_intercept,egger_p,begg_tau,begg_p,studies_imputed,adjusted_hr
+OS,Overall survival,27,0.61 (0.53-0.71),-0.856,0.2549,-0.219,0.1137,6,0.69 (0.59-0.81)
+PFS,Progression-free survival,22,0.65 (0.57-0.74),-1.512,0.046,-0.359,0.0194,6,0.71 (0.62-0.81)

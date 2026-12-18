@@ -1,0 +1,4 @@
+"term","num_df","denom_df","F","p"
+"Treatment arm",2,42,1.0956,0.3437
+"Day",7,36.743,5.2856,0.0003063
+"Treatment arm x day",14,51.245,1.7033,0.084
